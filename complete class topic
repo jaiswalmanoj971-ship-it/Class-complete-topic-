@@ -1,0 +1,63 @@
+     #include <iostream>  
+ #include <string>
+ 
+using namespace std;
+                              
+class example{
+
+  private:
+     string sample;
+
+    public:           //this data get from user from main function ;
+
+                                                   //defoult parameter constructor:
+
+    example(){
+      cout<<"hello I'm constructor "<<endl;  //this is msg when class is called ;
+                              //default value for country ;
+                      // country value directly assign when call :
+      
+    }
+    ~example(){                     //destructor :
+      cout<<"I'm destructor called"<<endl;}
+     
+
+    example(string sample){
+           this->sample=sample;       // this->marks adding this property we can use same name for parameter and class member variable
+                    //default value for country ;
+
+    }  
+
+
+    void show(){          //this function is called method to show data;
+
+
+      cout<<"Sample Data:"<<sample<<endl;
+
+    }
+
+ 
+
+};
+
+int data(){
+     
+    
+    string sample="Hello user";
+     example();
+     example use(sample);  //object created for class student ;
+     use.show();
+    
+    return 0;
+}
+
+
+ int main(){
+data();
+  
+ 
+    return 0;
+ }
+ 
+
+ 
